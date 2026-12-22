@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Number and diversity of the jointly optimised models ($K$) on TOURISM. Validity on the optimised models, on held-out models of the same families (fresh seeds), and on two unseen architectures (mean of TSMixer and TFT); edit size $\ell_1$ per input step and share of windows without a returned edit (``none''). Mean$\pm$sd over seeds.}
+\label{tab:kmodels}
+\small
+\begin{tabular}{llrcccccc}
+\toprule
+Method & Set & $K$ & opt. & held-out & unseen & $\ell_1$ & none \\
+\midrule
+QP & one model & 1 & 0.68 & 0.03$\pm$0.03 & 0.10$\pm$0.08 & 0.131 & 0.32 \\
+QP & same arch. & 3 & 0.46 & 0.10$\pm$0.03 & 0.15$\pm$0.04 & 0.113 & 0.54 \\
+QP & mixed arch. & 3 & 0.56 & 0.22$\pm$0.08 & 0.21$\pm$0.03 & 0.146 & 0.44 \\
+QP & same arch. & 5 & 0.36 & 0.12$\pm$0.03 & 0.15$\pm$0.03 & 0.103 & 0.64 \\
+QP & mixed arch. & 5 & 0.45 & 0.23$\pm$0.06 & 0.20$\pm$0.02 & 0.136 & 0.55 \\
+\midrule
+ForecastCF & one model & 1 & 1.00 & 0.08$\pm$0.06 & 0.15$\pm$0.14 & 0.485 & 0.00 \\
+ForecastCF & same arch. & 3 & 1.00 & 0.23$\pm$0.08 & 0.20$\pm$0.14 & 0.480 & 0.00 \\
+ForecastCF & mixed arch. & 3 & 1.00 & 0.38$\pm$0.15 & 0.24$\pm$0.13 & 0.475 & 0.00 \\
+ForecastCF & same arch. & 5 & 1.00 & 0.28$\pm$0.09 & 0.26$\pm$0.20 & 0.482 & 0.00 \\
+ForecastCF & mixed arch. & 5 & 0.99 & 0.53$\pm$0.06 & 0.31$\pm$0.10 & 0.477 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{Number and diversity of the jointly optimised models ($K$) on NN5. Validity on the optimised models, on held-out models of the same families (fresh seeds), and on two unseen architectures (mean of TSMixer and TFT); edit size $\ell_1$ per input step and share of windows without a returned edit (``none''). Mean$\pm$sd over seeds.}
+\label{tab:kmodels}
+\small
+\begin{tabular}{llrcccccc}
+\toprule
+Method & Set & $K$ & opt. & held-out & unseen & $\ell_1$ & none \\
+\midrule
+QP & one model & 1 & 0.98 & 0.16$\pm$0.04 & 0.02$\pm$0.01 & 0.050 & 0.01 \\
+QP & same arch. & 3 & 0.93 & 0.27$\pm$0.03 & 0.05$\pm$0.02 & 0.056 & 0.06 \\
+QP & mixed arch. & 3 & 0.98 & 0.57$\pm$0.11 & 0.14$\pm$0.02 & 0.068 & 0.02 \\
+QP & same arch. & 5 & 0.92 & 0.30$\pm$0.05 & 0.06$\pm$0.01 & 0.056 & 0.08 \\
+QP & mixed arch. & 5 & 0.94 & 0.70$\pm$0.02 & 0.17$\pm$0.04 & 0.070 & 0.03 \\
+\midrule
+ForecastCF & one model & 1 & 1.00 & 0.12$\pm$0.01 & 0.03$\pm$0.02 & 0.114 & 0.00 \\
+ForecastCF & same arch. & 3 & 1.00 & 0.24$\pm$0.05 & 0.05$\pm$0.02 & 0.125 & 0.00 \\
+ForecastCF & mixed arch. & 3 & 1.00 & 0.70$\pm$0.06 & 0.27$\pm$0.10 & 0.144 & 0.00 \\
+ForecastCF & same arch. & 5 & 1.00 & 0.30$\pm$0.07 & 0.06$\pm$0.00 & 0.131 & 0.00 \\
+ForecastCF & mixed arch. & 5 & 1.00 & 0.83$\pm$0.04 & 0.36$\pm$0.10 & 0.153 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{table}
