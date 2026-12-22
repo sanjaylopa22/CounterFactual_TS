@@ -1,0 +1,351 @@
+nohup: ignoring input
+== cif2016: back=15 horizon=12 band=percentile:0.25,0.75 max_series=None methods=['basenn', 'baseshift', 'forecastcf', 'forecastcf_m', 'forecastcf_ens', 'qp1', 'qp3']
+loaded 57 series, lengths min/median/max = 60/120/120
+[seed 0] windows train/val/test = 2336/650/651 (train used: 2336)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.06495   0.11346               0.10834
+    mlp_s0  0.04418   0.11680               0.10834
+dlinear_s0  0.06975   0.19136               0.10834
+    gru_s1  0.06583   0.11836               0.10834
+    mlp_s1  0.04405   0.12962               0.10834
+dlinear_s1  0.09091   0.28478               0.10834
+[seed 0] test windows violating the band (primary model): 0.849; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.435 prox_l1=0.2187 sparsity=0.996 runtime=0.1 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.955 valid_held=0.227 prox_l1=0.3505 sparsity=1.000 runtime=0.8 ms/inst unreachable=0.000
+  forecastcf      valid_opt=1.000 valid_held=0.267 prox_l1=0.1582 sparsity=0.665 runtime=0.5 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=1.000 valid_held=0.220 prox_l1=0.1585 sparsity=0.666 runtime=0.5 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.395 valid_held=0.207 prox_l1=0.1878 sparsity=0.665 runtime=3.7 ms/inst unreachable=0.000
+  qp1             valid_opt=1.000 valid_held=0.347 prox_l1=0.0646 sparsity=0.248 runtime=1.0 ms/inst unreachable=0.000
+  qp3             valid_opt=0.385 valid_held=0.183 prox_l1=0.1591 sparsity=0.522 runtime=2.2 ms/inst unreachable=0.615
+[seed 0] done in 3s -> ./out_mutable10/cif2016/seed0
+[seed 1] windows train/val/test = 2336/650/651 (train used: 2336)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.06563   0.11634               0.10834
+    mlp_s0  0.04546   0.11711               0.10834
+dlinear_s0  0.06367   0.16971               0.10834
+    gru_s1  0.06516   0.11083               0.10834
+    mlp_s1  0.04383   0.12367               0.10834
+dlinear_s1  0.06937   0.18778               0.10834
+[seed 1] test windows violating the band (primary model): 0.853; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.352 prox_l1=0.2287 sparsity=0.996 runtime=0.1 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.980 valid_held=0.147 prox_l1=0.3761 sparsity=1.000 runtime=0.8 ms/inst unreachable=0.000
+  forecastcf      valid_opt=1.000 valid_held=0.010 prox_l1=0.1970 sparsity=0.666 runtime=0.5 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=1.000 valid_held=0.008 prox_l1=0.1962 sparsity=0.666 runtime=0.6 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.470 valid_held=0.215 prox_l1=0.2004 sparsity=0.665 runtime=3.7 ms/inst unreachable=0.000
+  qp1             valid_opt=1.000 valid_held=0.030 prox_l1=0.0634 sparsity=0.242 runtime=1.0 ms/inst unreachable=0.000
+  qp3             valid_opt=0.470 valid_held=0.168 prox_l1=0.1590 sparsity=0.521 runtime=2.0 ms/inst unreachable=0.530
+[seed 1] done in 2s -> ./out_mutable10/cif2016/seed1
+[seed 2] windows train/val/test = 2336/650/651 (train used: 2336)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.06547   0.10959               0.10834
+    mlp_s0  0.04280   0.10834               0.10834
+dlinear_s0  0.06401   0.17427               0.10834
+    gru_s1  0.06288   0.17357               0.10834
+    mlp_s1  0.04425   0.12886               0.10834
+dlinear_s1  0.06735   0.18372               0.10834
+[seed 2] test windows violating the band (primary model): 0.853; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.182 prox_l1=0.2467 sparsity=0.995 runtime=0.1 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.945 valid_held=0.303 prox_l1=0.3492 sparsity=1.000 runtime=0.6 ms/inst unreachable=0.000
+  forecastcf      valid_opt=1.000 valid_held=0.042 prox_l1=0.1406 sparsity=0.665 runtime=0.5 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=1.000 valid_held=0.037 prox_l1=0.1417 sparsity=0.665 runtime=0.5 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.420 valid_held=0.235 prox_l1=0.1839 sparsity=0.665 runtime=3.5 ms/inst unreachable=0.000
+  qp1             valid_opt=1.000 valid_held=0.072 prox_l1=0.0789 sparsity=0.250 runtime=1.0 ms/inst unreachable=0.000
+  qp3             valid_opt=0.385 valid_held=0.208 prox_l1=0.1397 sparsity=0.487 runtime=1.8 ms/inst unreachable=0.615
+[seed 2] done in 3s -> ./out_mutable10/cif2016/seed2
+[seed 3] windows train/val/test = 2336/650/651 (train used: 2336)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.06605   0.11846               0.10834
+    mlp_s0  0.04331   0.12175               0.10834
+dlinear_s0  0.07354   0.21108               0.10834
+    gru_s1  0.06543   0.11824               0.10834
+    mlp_s1  0.04380   0.13422               0.10834
+dlinear_s1  0.08006   0.23405               0.10834
+[seed 3] test windows violating the band (primary model): 0.845; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.217 prox_l1=0.2169 sparsity=0.997 runtime=0.1 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.965 valid_held=0.140 prox_l1=0.3601 sparsity=1.000 runtime=0.9 ms/inst unreachable=0.000
+  forecastcf      valid_opt=1.000 valid_held=0.025 prox_l1=0.1476 sparsity=0.666 runtime=0.6 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=1.000 valid_held=0.025 prox_l1=0.1479 sparsity=0.666 runtime=0.6 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.395 valid_held=0.242 prox_l1=0.1865 sparsity=0.666 runtime=4.2 ms/inst unreachable=0.000
+  qp1             valid_opt=1.000 valid_held=0.032 prox_l1=0.0616 sparsity=0.248 runtime=1.0 ms/inst unreachable=0.000
+  qp3             valid_opt=0.395 valid_held=0.228 prox_l1=0.1440 sparsity=0.516 runtime=1.8 ms/inst unreachable=0.605
+[seed 3] done in 3s -> ./out_mutable10/cif2016/seed3
+[seed 4] windows train/val/test = 2336/650/651 (train used: 2336)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.06555   0.11643               0.10834
+    mlp_s0  0.04429   0.13159               0.10834
+dlinear_s0  0.07415   0.21819               0.10834
+    gru_s1  0.06601   0.11816               0.10834
+    mlp_s1  0.04382   0.11590               0.10834
+dlinear_s1  0.07160   0.19984               0.10834
+[seed 4] test windows violating the band (primary model): 0.843; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.275 prox_l1=0.2250 sparsity=0.996 runtime=0.1 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.960 valid_held=0.157 prox_l1=0.3544 sparsity=1.000 runtime=0.8 ms/inst unreachable=0.000
+  forecastcf      valid_opt=1.000 valid_held=0.015 prox_l1=0.1416 sparsity=0.666 runtime=0.5 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=1.000 valid_held=0.015 prox_l1=0.1418 sparsity=0.666 runtime=0.5 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.650 valid_held=0.343 prox_l1=0.1923 sparsity=0.667 runtime=3.8 ms/inst unreachable=0.000
+  qp1             valid_opt=1.000 valid_held=0.035 prox_l1=0.0690 sparsity=0.235 runtime=1.0 ms/inst unreachable=0.000
+  qp3             valid_opt=0.610 valid_held=0.295 prox_l1=0.1392 sparsity=0.491 runtime=2.0 ms/inst unreachable=0.390
+[seed 4] done in 3s -> ./out_mutable10/cif2016/seed4
+== nn5: back=70 horizon=56 band=percentile:0.25,0.75 max_series=None methods=['basenn', 'baseshift', 'forecastcf', 'forecastcf_m', 'forecastcf_ens', 'qp1', 'qp3']
+loaded 111 series, lengths min/median/max = 791/791/791
+[seed 0] windows train/val/test = 38739/11433/11544 (train used: 30000)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.01744   0.01801               0.07046
+    mlp_s0  0.01648   0.01688               0.07046
+dlinear_s0  0.01644   0.01750               0.07046
+    gru_s1  0.01753   0.01811               0.07046
+    mlp_s1  0.01653   0.01723               0.07046
+dlinear_s1  0.01643   0.01751               0.07046
+[seed 0] test windows violating the band (primary model): 0.989; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.255 prox_l1=0.1472 sparsity=0.996 runtime=2.9 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.070 valid_held=0.002 prox_l1=0.1000 sparsity=1.000 runtime=4.2 ms/inst unreachable=0.000
+  forecastcf      valid_opt=0.930 valid_held=0.050 prox_l1=0.0462 sparsity=0.143 runtime=14.1 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=0.930 valid_held=0.085 prox_l1=0.0475 sparsity=0.143 runtime=14.7 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.205 valid_held=0.112 prox_l1=0.0471 sparsity=0.143 runtime=18.0 ms/inst unreachable=0.000
+  qp1             valid_opt=0.695 valid_held=0.095 prox_l1=0.0344 sparsity=0.113 runtime=26.6 ms/inst unreachable=0.305
+  qp3             valid_opt=0.170 valid_held=0.095 prox_l1=0.0398 sparsity=0.126 runtime=26.4 ms/inst unreachable=0.825
+[seed 0] done in 93s -> ./out_mutable10/nn5/seed0
+[seed 1] windows train/val/test = 38739/11433/11544 (train used: 30000)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.01764   0.01851               0.07046
+    mlp_s0  0.01665   0.01703               0.07046
+dlinear_s0  0.01645   0.01752               0.07046
+    gru_s1  0.01756   0.01870               0.07046
+    mlp_s1  0.01648   0.01703               0.07046
+dlinear_s1  0.01643   0.01746               0.07046
+[seed 1] test windows violating the band (primary model): 0.991; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.393 prox_l1=0.1590 sparsity=0.997 runtime=2.8 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.080 valid_held=0.023 prox_l1=0.1012 sparsity=1.000 runtime=5.7 ms/inst unreachable=0.000
+  forecastcf      valid_opt=0.910 valid_held=0.100 prox_l1=0.0486 sparsity=0.143 runtime=13.0 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=0.900 valid_held=0.123 prox_l1=0.0496 sparsity=0.143 runtime=12.8 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.170 valid_held=0.107 prox_l1=0.0499 sparsity=0.143 runtime=14.3 ms/inst unreachable=0.000
+  qp1             valid_opt=0.560 valid_held=0.113 prox_l1=0.0334 sparsity=0.114 runtime=30.9 ms/inst unreachable=0.440
+  qp3             valid_opt=0.135 valid_held=0.092 prox_l1=0.0453 sparsity=0.126 runtime=23.4 ms/inst unreachable=0.865
+[seed 1] done in 92s -> ./out_mutable10/nn5/seed1
+[seed 2] windows train/val/test = 38739/11433/11544 (train used: 30000)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.01712   0.01823               0.07046
+    mlp_s0  0.01654   0.01737               0.07046
+dlinear_s0  0.01640   0.01755               0.07046
+    gru_s1  0.01760   0.01833               0.07046
+    mlp_s1  0.01652   0.01661               0.07046
+dlinear_s1  0.01641   0.01752               0.07046
+[seed 2] test windows violating the band (primary model): 0.995; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.375 prox_l1=0.1532 sparsity=0.995 runtime=3.2 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.055 valid_held=0.012 prox_l1=0.1077 sparsity=1.000 runtime=6.0 ms/inst unreachable=0.000
+  forecastcf      valid_opt=0.900 valid_held=0.028 prox_l1=0.0454 sparsity=0.143 runtime=14.4 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=0.900 valid_held=0.042 prox_l1=0.0461 sparsity=0.143 runtime=14.8 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.265 valid_held=0.098 prox_l1=0.0477 sparsity=0.143 runtime=15.2 ms/inst unreachable=0.000
+  qp1             valid_opt=0.585 valid_held=0.030 prox_l1=0.0313 sparsity=0.111 runtime=26.4 ms/inst unreachable=0.415
+  qp3             valid_opt=0.240 valid_held=0.107 prox_l1=0.0406 sparsity=0.121 runtime=19.1 ms/inst unreachable=0.760
+[seed 2] done in 94s -> ./out_mutable10/nn5/seed2
+[seed 3] windows train/val/test = 38739/11433/11544 (train used: 30000)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.01750   0.01817               0.07046
+    mlp_s0  0.01648   0.01688               0.07046
+dlinear_s0  0.01641   0.01760               0.07046
+    gru_s1  0.01760   0.01794               0.07046
+    mlp_s1  0.01645   0.01699               0.07046
+dlinear_s1  0.01641   0.01750               0.07046
+[seed 3] test windows violating the band (primary model): 0.991; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.342 prox_l1=0.1475 sparsity=0.995 runtime=3.0 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.095 valid_held=0.013 prox_l1=0.0913 sparsity=1.000 runtime=5.7 ms/inst unreachable=0.000
+  forecastcf      valid_opt=0.990 valid_held=0.030 prox_l1=0.0465 sparsity=0.143 runtime=15.2 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=0.985 valid_held=0.035 prox_l1=0.0471 sparsity=0.143 runtime=14.6 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.240 valid_held=0.125 prox_l1=0.0487 sparsity=0.143 runtime=15.5 ms/inst unreachable=0.000
+  qp1             valid_opt=0.685 valid_held=0.055 prox_l1=0.0314 sparsity=0.105 runtime=28.5 ms/inst unreachable=0.315
+  qp3             valid_opt=0.195 valid_held=0.125 prox_l1=0.0410 sparsity=0.126 runtime=21.4 ms/inst unreachable=0.805
+[seed 3] done in 95s -> ./out_mutable10/nn5/seed3
+[seed 4] windows train/val/test = 38739/11433/11544 (train used: 30000)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.01748   0.01802               0.07046
+    mlp_s0  0.01639   0.01666               0.07046
+dlinear_s0  0.01640   0.01750               0.07046
+    gru_s1  0.01724   0.01872               0.07046
+    mlp_s1  0.01645   0.01696               0.07046
+dlinear_s1  0.01641   0.01753               0.07046
+[seed 4] test windows violating the band (primary model): 0.993; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.432 prox_l1=0.1469 sparsity=0.994 runtime=3.0 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.055 valid_held=0.007 prox_l1=0.0657 sparsity=1.000 runtime=5.5 ms/inst unreachable=0.000
+  forecastcf      valid_opt=0.960 valid_held=0.062 prox_l1=0.0436 sparsity=0.143 runtime=14.6 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=0.955 valid_held=0.068 prox_l1=0.0445 sparsity=0.143 runtime=13.8 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.260 valid_held=0.165 prox_l1=0.0481 sparsity=0.143 runtime=13.8 ms/inst unreachable=0.000
+  qp1             valid_opt=0.675 valid_held=0.072 prox_l1=0.0289 sparsity=0.107 runtime=30.8 ms/inst unreachable=0.325
+  qp3             valid_opt=0.150 valid_held=0.105 prox_l1=0.0358 sparsity=0.118 runtime=26.4 ms/inst unreachable=0.845
+[seed 4] done in 94s -> ./out_mutable10/nn5/seed4
+== tourism: back=30 horizon=24 band=percentile:0.25,0.75 max_series=None methods=['basenn', 'baseshift', 'forecastcf', 'forecastcf_m', 'forecastcf_ens', 'qp1', 'qp3']
+loaded 366 series, lengths min/median/max = 91/330/333
+[seed 0] windows train/val/test = 45996/13523/13535 (train used: 30000)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.09430   0.50034               0.48028
+    mlp_s0  0.08025   0.27239               0.48028
+dlinear_s0  0.06853   0.17510               0.48028
+    gru_s1  0.09709   0.49337               0.48028
+    mlp_s1  0.07634   0.25933               0.48028
+dlinear_s1  0.06868   0.17678               0.48028
+[seed 0] test windows violating the band (primary model): 0.996; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.480 prox_l1=0.4236 sparsity=0.997 runtime=1.7 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.045 valid_held=0.015 prox_l1=0.1222 sparsity=1.000 runtime=2.3 ms/inst unreachable=0.000
+  forecastcf      valid_opt=0.845 valid_held=0.045 prox_l1=0.1731 sparsity=0.333 runtime=6.0 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=0.845 valid_held=0.060 prox_l1=0.1736 sparsity=0.333 runtime=5.8 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.245 valid_held=0.093 prox_l1=0.1138 sparsity=0.333 runtime=6.7 ms/inst unreachable=0.000
+  qp1             valid_opt=0.345 valid_held=0.025 prox_l1=0.0890 sparsity=0.261 runtime=2.9 ms/inst unreachable=0.655
+  qp3             valid_opt=0.110 valid_held=0.057 prox_l1=0.0580 sparsity=0.232 runtime=3.8 ms/inst unreachable=0.890
+[seed 0] done in 36s -> ./out_mutable10/tourism/seed0
+[seed 1] windows train/val/test = 45996/13523/13535 (train used: 30000)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.10133   0.48196               0.48028
+    mlp_s0  0.08042   0.29739               0.48028
+dlinear_s0  0.06879   0.17659               0.48028
+    gru_s1  0.09923   0.43736               0.48028
+    mlp_s1  0.07868   0.29268               0.48028
+dlinear_s1  0.06853   0.17609               0.48028
+[seed 1] test windows violating the band (primary model): 0.981; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.327 prox_l1=0.5098 sparsity=0.998 runtime=1.7 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.150 valid_held=0.028 prox_l1=0.3932 sparsity=1.000 runtime=2.1 ms/inst unreachable=0.000
+  forecastcf      valid_opt=0.975 valid_held=0.128 prox_l1=0.1895 sparsity=0.333 runtime=6.8 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=0.975 valid_held=0.130 prox_l1=0.1898 sparsity=0.333 runtime=6.3 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.150 valid_held=0.045 prox_l1=0.1209 sparsity=0.332 runtime=5.5 ms/inst unreachable=0.000
+  qp1             valid_opt=0.595 valid_held=0.148 prox_l1=0.0941 sparsity=0.269 runtime=3.0 ms/inst unreachable=0.405
+  qp3             valid_opt=0.055 valid_held=0.022 prox_l1=0.0701 sparsity=0.258 runtime=3.3 ms/inst unreachable=0.945
+[seed 1] done in 21s -> ./out_mutable10/tourism/seed1
+[seed 2] windows train/val/test = 45996/13523/13535 (train used: 30000)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.09681   0.48217               0.48028
+    mlp_s0  0.08019   0.26460               0.48028
+dlinear_s0  0.06854   0.17633               0.48028
+    gru_s1  0.09905   0.44268               0.48028
+    mlp_s1  0.08062   0.26481               0.48028
+dlinear_s1  0.06882   0.17727               0.48028
+[seed 2] test windows violating the band (primary model): 0.995; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.870 prox_l1=0.4579 sparsity=0.998 runtime=1.7 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.025 valid_held=0.005 prox_l1=0.2088 sparsity=1.000 runtime=2.7 ms/inst unreachable=0.000
+  forecastcf      valid_opt=0.850 valid_held=0.075 prox_l1=0.1824 sparsity=0.333 runtime=5.9 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=0.825 valid_held=0.075 prox_l1=0.1776 sparsity=0.333 runtime=6.4 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.170 valid_held=0.090 prox_l1=0.1060 sparsity=0.332 runtime=7.1 ms/inst unreachable=0.000
+  qp1             valid_opt=0.230 valid_held=0.042 prox_l1=0.0675 sparsity=0.257 runtime=2.8 ms/inst unreachable=0.770
+  qp3             valid_opt=0.100 valid_held=0.073 prox_l1=0.0482 sparsity=0.238 runtime=3.7 ms/inst unreachable=0.900
+[seed 2] done in 29s -> ./out_mutable10/tourism/seed2
+[seed 3] windows train/val/test = 45996/13523/13535 (train used: 30000)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.09524   0.48948               0.48028
+    mlp_s0  0.07732   0.24578               0.48028
+dlinear_s0  0.06841   0.17490               0.48028
+    gru_s1  0.09457   0.47428               0.48028
+    mlp_s1  0.07787   0.28559               0.48028
+dlinear_s1  0.06864   0.17568               0.48028
+[seed 3] test windows violating the band (primary model): 0.993; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.568 prox_l1=0.5090 sparsity=0.997 runtime=1.6 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.050 valid_held=0.015 prox_l1=0.2760 sparsity=1.000 runtime=2.2 ms/inst unreachable=0.000
+  forecastcf      valid_opt=0.865 valid_held=0.108 prox_l1=0.1758 sparsity=0.333 runtime=6.2 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=0.880 valid_held=0.117 prox_l1=0.1784 sparsity=0.333 runtime=6.1 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.200 valid_held=0.122 prox_l1=0.0955 sparsity=0.333 runtime=6.5 ms/inst unreachable=0.000
+  qp1             valid_opt=0.455 valid_held=0.057 prox_l1=0.0826 sparsity=0.259 runtime=2.9 ms/inst unreachable=0.545
+  qp3             valid_opt=0.130 valid_held=0.092 prox_l1=0.0608 sparsity=0.253 runtime=3.4 ms/inst unreachable=0.870
+[seed 3] done in 32s -> ./out_mutable10/tourism/seed3
+[seed 4] windows train/val/test = 45996/13523/13535 (train used: 30000)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.09193   0.45684               0.48028
+    mlp_s0  0.08035   0.26735               0.48028
+dlinear_s0  0.06802   0.17279               0.48028
+    gru_s1  0.09774   0.51039               0.48028
+    mlp_s1  0.07843   0.26607               0.48028
+dlinear_s1  0.06842   0.17433               0.48028
+[seed 4] test windows violating the band (primary model): 0.996; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.622 prox_l1=0.4681 sparsity=0.997 runtime=1.6 ms/inst unreachable=0.000
+  baseshift       valid_opt=0.025 valid_held=0.017 prox_l1=0.1320 sparsity=1.000 runtime=1.8 ms/inst unreachable=0.000
+  forecastcf      valid_opt=0.705 valid_held=0.043 prox_l1=0.1639 sparsity=0.333 runtime=7.1 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=0.685 valid_held=0.052 prox_l1=0.1619 sparsity=0.333 runtime=6.5 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=0.165 valid_held=0.078 prox_l1=0.1098 sparsity=0.332 runtime=7.2 ms/inst unreachable=0.000
+  qp1             valid_opt=0.330 valid_held=0.037 prox_l1=0.0896 sparsity=0.263 runtime=3.0 ms/inst unreachable=0.670
+  qp3             valid_opt=0.110 valid_held=0.063 prox_l1=0.0612 sparsity=0.239 runtime=3.9 ms/inst unreachable=0.890
+[seed 4] done in 41s -> ./out_mutable10/tourism/seed4
+== sodra: back=36 horizon=12 band=abs:18,25 max_series=None methods=['basenn', 'baseshift', 'forecastcf', 'forecastcf_m', 'forecastcf_ens', 'qp1', 'qp3']
+[sodra] target column = '412A1051_MV' (26352 rows). CHECK this is the Kappa number.
+loaded 1 series, lengths min/median/max = 26352/26352/26352
+[seed 0] windows train/val/test = 15764/5259/5260 (train used: 15764)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.00110   0.00145               0.00158
+    mlp_s0  0.00103   0.00139               0.00158
+dlinear_s0  0.00129   0.00188               0.00158
+    gru_s1  0.00110   0.00145               0.00158
+    mlp_s1  0.00103   0.00140               0.00158
+dlinear_s1  0.00129   0.00186               0.00158
+[seed 0] test windows violating the band (primary model): 0.937; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.583 prox_l1=0.0399 sparsity=0.980 runtime=1.0 ms/inst unreachable=0.000
+  baseshift       valid_opt=1.000 valid_held=0.415 prox_l1=0.1389 sparsity=1.000 runtime=0.8 ms/inst unreachable=0.000
+  forecastcf      valid_opt=1.000 valid_held=0.053 prox_l1=0.0315 sparsity=0.278 runtime=2.8 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=1.000 valid_held=0.073 prox_l1=0.0316 sparsity=0.278 runtime=3.2 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=1.000 valid_held=0.650 prox_l1=0.0441 sparsity=0.278 runtime=1.6 ms/inst unreachable=0.000
+  qp1             valid_opt=1.000 valid_held=0.553 prox_l1=0.0037 sparsity=0.028 runtime=1.5 ms/inst unreachable=0.000
+  qp3             valid_opt=1.000 valid_held=0.663 prox_l1=0.0140 sparsity=0.081 runtime=2.5 ms/inst unreachable=0.000
+[seed 0] done in 23s -> ./out_mutable10/sodra/seed0
+[seed 1] windows train/val/test = 15764/5259/5260 (train used: 15764)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.00108   0.00149               0.00158
+    mlp_s0  0.00107   0.00145               0.00158
+dlinear_s0  0.00127   0.00182               0.00158
+    gru_s1  0.00108   0.00148               0.00158
+    mlp_s1  0.00107   0.00147               0.00158
+dlinear_s1  0.00125   0.00179               0.00158
+[seed 1] test windows violating the band (primary model): 0.943; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.648 prox_l1=0.0397 sparsity=0.981 runtime=0.8 ms/inst unreachable=0.000
+  baseshift       valid_opt=1.000 valid_held=0.448 prox_l1=0.1447 sparsity=1.000 runtime=0.5 ms/inst unreachable=0.000
+  forecastcf      valid_opt=1.000 valid_held=0.390 prox_l1=0.0304 sparsity=0.278 runtime=2.9 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=1.000 valid_held=0.407 prox_l1=0.0305 sparsity=0.278 runtime=2.3 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=1.000 valid_held=0.693 prox_l1=0.0434 sparsity=0.278 runtime=1.7 ms/inst unreachable=0.000
+  qp1             valid_opt=1.000 valid_held=0.647 prox_l1=0.0039 sparsity=0.028 runtime=1.5 ms/inst unreachable=0.000
+  qp3             valid_opt=1.000 valid_held=0.668 prox_l1=0.0139 sparsity=0.081 runtime=2.6 ms/inst unreachable=0.000
+[seed 1] done in 24s -> ./out_mutable10/sodra/seed1
+[seed 2] windows train/val/test = 15764/5259/5260 (train used: 15764)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.00108   0.00146               0.00158
+    mlp_s0  0.00103   0.00142               0.00158
+dlinear_s0  0.00119   0.00168               0.00158
+    gru_s1  0.00109   0.00145               0.00158
+    mlp_s1  0.00105   0.00144               0.00158
+dlinear_s1  0.00125   0.00178               0.00158
+[seed 2] test windows violating the band (primary model): 0.938; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.567 prox_l1=0.0398 sparsity=0.979 runtime=0.9 ms/inst unreachable=0.000
+  baseshift       valid_opt=1.000 valid_held=0.318 prox_l1=0.1379 sparsity=1.000 runtime=0.6 ms/inst unreachable=0.000
+  forecastcf      valid_opt=1.000 valid_held=0.182 prox_l1=0.0305 sparsity=0.278 runtime=3.1 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=1.000 valid_held=0.195 prox_l1=0.0305 sparsity=0.278 runtime=2.7 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=1.000 valid_held=0.730 prox_l1=0.0388 sparsity=0.278 runtime=2.6 ms/inst unreachable=0.000
+  qp1             valid_opt=1.000 valid_held=0.607 prox_l1=0.0038 sparsity=0.028 runtime=1.7 ms/inst unreachable=0.000
+  qp3             valid_opt=1.000 valid_held=0.975 prox_l1=0.0132 sparsity=0.081 runtime=2.8 ms/inst unreachable=0.000
+[seed 2] done in 21s -> ./out_mutable10/sodra/seed2
+[seed 3] windows train/val/test = 15764/5259/5260 (train used: 15764)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.00109   0.00145               0.00158
+    mlp_s0  0.00105   0.00142               0.00158
+dlinear_s0  0.00129   0.00185               0.00158
+    gru_s1  0.00109   0.00146               0.00158
+    mlp_s1  0.00104   0.00141               0.00158
+dlinear_s1  0.00123   0.00177               0.00158
+[seed 3] test windows violating the band (primary model): 0.942; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.628 prox_l1=0.0426 sparsity=0.983 runtime=1.0 ms/inst unreachable=0.000
+  baseshift       valid_opt=1.000 valid_held=0.345 prox_l1=0.1343 sparsity=1.000 runtime=0.8 ms/inst unreachable=0.000
+  forecastcf      valid_opt=1.000 valid_held=0.485 prox_l1=0.0303 sparsity=0.278 runtime=1.2 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=1.000 valid_held=0.497 prox_l1=0.0304 sparsity=0.278 runtime=1.2 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=1.000 valid_held=0.707 prox_l1=0.0476 sparsity=0.278 runtime=3.5 ms/inst unreachable=0.000
+  qp1             valid_opt=1.000 valid_held=0.660 prox_l1=0.0037 sparsity=0.028 runtime=1.7 ms/inst unreachable=0.000
+  qp3             valid_opt=1.000 valid_held=0.903 prox_l1=0.0137 sparsity=0.075 runtime=2.7 ms/inst unreachable=0.000
+[seed 3] done in 25s -> ./out_mutable10/sodra/seed3
+[seed 4] windows train/val/test = 15764/5259/5260 (train used: 15764)
+     model  val_mse  test_mse  naive_last_value_mse
+    gru_s0  0.00109   0.00145               0.00158
+    mlp_s0  0.00104   0.00141               0.00158
+dlinear_s0  0.00122   0.00173               0.00158
+    gru_s1  0.00109   0.00146               0.00158
+    mlp_s1  0.00105   0.00142               0.00158
+dlinear_s1  0.00132   0.00191               0.00158
+[seed 4] test windows violating the band (primary model): 0.921; explaining 200
+  basenn          valid_opt=1.000 valid_held=0.660 prox_l1=0.0406 sparsity=0.974 runtime=0.9 ms/inst unreachable=0.000
+  baseshift       valid_opt=1.000 valid_held=0.118 prox_l1=0.1329 sparsity=1.000 runtime=0.5 ms/inst unreachable=0.000
+  forecastcf      valid_opt=1.000 valid_held=0.500 prox_l1=0.0292 sparsity=0.278 runtime=3.1 ms/inst unreachable=0.000
+  forecastcf_m    valid_opt=1.000 valid_held=0.505 prox_l1=0.0292 sparsity=0.278 runtime=2.9 ms/inst unreachable=0.000
+  forecastcf_ens  valid_opt=1.000 valid_held=0.763 prox_l1=0.0402 sparsity=0.278 runtime=1.7 ms/inst unreachable=0.000
+  qp1             valid_opt=1.000 valid_held=0.665 prox_l1=0.0037 sparsity=0.028 runtime=1.5 ms/inst unreachable=0.000
+  qp3             valid_opt=1.000 valid_held=0.802 prox_l1=0.0116 sparsity=0.061 runtime=2.3 ms/inst unreachable=0.000
+[seed 4] done in 23s -> ./out_mutable10/sodra/seed4
+Now aggregate each folder, e.g.:  python aggregate.py --out ./out_band_10_90
