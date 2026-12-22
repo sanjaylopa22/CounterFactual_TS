@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Size of the explained forecaster on NN5. Validity on the optimised and on the held-out models, edit size $\ell_1$, share without a returned edit (``none'') and run time per window, for QP-1 and QP-3 (ForecastCF-3 for reference). Mean over seeds.}
+\label{tab:size}
+\small
+\begin{tabular}{llrrcccccc}
+\toprule
+Sweep & Size & Params & MSE & Method & opt. & held-out & $\ell_1$ & none & ms \\
+\midrule
+GRU hidden & 8 & 768 & 0.0615 & QP-1 & 1.00 & 0.04 & 0.002 & 0.00 & 43 \\
+ & & &  & QP-3 & 1.00 & 0.12 & 0.066 & 0.00 & 60 \\
+ & & &  & ForecastCF-3 & 1.00 & 0.46 & 0.141 & 0.00 & 19 \\
+ & 32 & 5208 & 0.0335 & QP-1 & 1.00 & 0.00 & 0.009 & 0.00 & 43 \\
+ & & &  & QP-3 & 1.00 & 0.08 & 0.088 & 0.00 & 79 \\
+ & & &  & ForecastCF-3 & 1.00 & 0.29 & 0.171 & 0.00 & 26 \\
+\midrule
+MLP depth & 1 & 16312 & 0.0191 & QP-1 & 1.00 & 0.04 & 0.038 & 0.00 & 16 \\
+ & & &  & QP-3 & 1.00 & 0.33 & 0.064 & 0.00 & 57 \\
+ & & &  & ForecastCF-3 & 1.00 & 0.42 & 0.138 & 0.00 & 21 \\
+ & 3 & 49336 & 0.0178 & QP-1 & 1.00 & 0.17 & 0.046 & 0.00 & 23 \\
+ & & &  & QP-3 & 1.00 & 0.29 & 0.068 & 0.00 & 59 \\
+ & & &  & ForecastCF-3 & 1.00 & 0.50 & 0.153 & 0.00 & 20 \\
+\bottomrule
+\end{tabular}
+\end{table}
