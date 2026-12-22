@@ -1,0 +1,40 @@
+\begin{table}[t]
+\centering
+\caption{Size of the explained forecaster on NN5. Validity on the optimised and on the held-out models, edit size $\ell_1$, share without a returned edit (``none'') and run time per window, for QP-1 and QP-3 (ForecastCF-3 for reference). Mean over seeds.}
+\label{tab:size}
+\small
+\begin{tabular}{llrrcccccc}
+\toprule
+Sweep & Size & Params & MSE & Method & opt. & held-out & $\ell_1$ & none & ms \\
+\midrule
+GRU hidden & 8 & 768 & 0.0222 & QP-1 & 0.97 & 0.07 & 0.046 & 0.03 & 39 \\
+ & & &  & QP-3 & 0.97 & 0.43 & 0.071 & 0.03 & 28 \\
+ & & &  & ForecastCF-3 & 1.00 & 0.62 & 0.151 & 0.00 & 4 \\
+ & 16 & 1864 & 0.0190 & QP-1 & 0.96 & 0.16 & 0.046 & 0.03 & 39 \\
+ & & &  & QP-3 & 0.95 & 0.54 & 0.066 & 0.05 & 24 \\
+ & & &  & ForecastCF-3 & 1.00 & 0.67 & 0.149 & 0.00 & 4 \\
+ & 32 & 5208 & 0.0182 & QP-1 & 0.98 & 0.15 & 0.050 & 0.01 & 35 \\
+ & & &  & QP-3 & 0.98 & 0.55 & 0.069 & 0.02 & 25 \\
+ & & &  & ForecastCF-3 & 1.00 & 0.68 & 0.144 & 0.00 & 5 \\
+ & 64 & 16504 & 0.0180 & QP-1 & 1.00 & 0.16 & 0.049 & 0.00 & 38 \\
+ & & &  & QP-3 & 1.00 & 0.60 & 0.069 & 0.00 & 25 \\
+ & & &  & ForecastCF-3 & 1.00 & 0.71 & 0.142 & 0.00 & 6 \\
+ & 128 & 57528 & 0.0179 & QP-1 & 1.00 & 0.06 & 0.041 & 0.00 & 42 \\
+ & & &  & QP-3 & 1.00 & 0.53 & 0.066 & 0.00 & 31 \\
+ & & &  & ForecastCF-3 & 1.00 & 0.67 & 0.145 & 0.00 & 13 \\
+\midrule
+MLP depth & 1 & 16312 & 0.0172 & QP-1 & 1.00 & 0.08 & 0.051 & 0.00 & 21 \\
+ & & &  & QP-3 & 0.96 & 0.46 & 0.063 & 0.04 & 26 \\
+ & & &  & ForecastCF-3 & 1.00 & 0.63 & 0.143 & 0.00 & 4 \\
+ & 2 & 32824 & 0.0168 & QP-1 & 0.97 & 0.10 & 0.049 & 0.00 & 33 \\
+ & & &  & QP-3 & 0.95 & 0.53 & 0.063 & 0.04 & 28 \\
+ & & &  & ForecastCF-3 & 1.00 & 0.71 & 0.142 & 0.00 & 4 \\
+ & 3 & 49336 & 0.0169 & QP-1 & 0.98 & 0.07 & 0.049 & 0.00 & 26 \\
+ & & &  & QP-3 & 0.95 & 0.50 & 0.065 & 0.05 & 25 \\
+ & & &  & ForecastCF-3 & 1.00 & 0.70 & 0.143 & 0.00 & 5 \\
+ & 4 & 65848 & 0.0168 & QP-1 & 0.98 & 0.12 & 0.049 & 0.00 & 27 \\
+ & & &  & QP-3 & 0.97 & 0.51 & 0.066 & 0.03 & 24 \\
+ & & &  & ForecastCF-3 & 1.00 & 0.64 & 0.144 & 0.00 & 5 \\
+\bottomrule
+\end{tabular}
+\end{table}

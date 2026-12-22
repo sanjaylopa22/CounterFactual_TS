@@ -1,0 +1,36 @@
+\begin{table}[t]
+\centering
+\caption{Run time of the QP method and of ForecastCF against window length $L$, horizon $H$ and number of jointly constrained models $K$ (NN5, ms per explained window, mean$\pm$sd over seeds). The QP has $L$ variables and $2KH{+}2L$ constraint rows; ``it.'' is the mean number of linearise-and-solve iterations.}
+\label{tab:scaling}
+\small
+\begin{tabular}{llrrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{QP size} & \multicolumn{3}{c}{QP} & ForecastCF \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-7}\cmidrule(lr){8-8}
+Sweep & $(L,H,K)$ & vars & rows & ms & it. & found & ms \\
+\midrule
+L & $(30,56,1)$ & 30 & 172 & 12$\pm$2 & 1.8 & 0.93 & 4$\pm$1 \\
+L & $(30,56,3)$ & 30 & 396 & 13$\pm$1 & 1.7 & 0.92 & 4$\pm$1 \\
+L & $(60,56,1)$ & 60 & 232 & 22$\pm$2 & 1.6 & 0.97 & 6$\pm$0 \\
+L & $(60,56,3)$ & 60 & 456 & 23$\pm$1 & 1.4 & 0.96 & 7$\pm$2 \\
+L & $(120,56,1)$ & 120 & 352 & 59$\pm$16 & 1.7 & 0.97 & 10$\pm$4 \\
+L & $(120,56,3)$ & 120 & 576 & 114$\pm$7 & 1.5 & 1.00 & 11$\pm$1 \\
+L & $(240,56,1)$ & 240 & 592 & 176$\pm$24 & 2.8 & 0.66 & 36$\pm$10 \\
+L & $(240,56,3)$ & 240 & 816 & 319$\pm$26 & 2.8 & 0.69 & 48$\pm$3 \\
+\midrule
+H & $(70,12,1)$ & 70 & 164 & 5$\pm$0 & 1.5 & 1.00 & 7$\pm$1 \\
+H & $(70,12,3)$ & 70 & 212 & 19$\pm$0 & 1.5 & 0.98 & 5$\pm$1 \\
+H & $(70,24,1)$ & 70 & 188 & 9$\pm$1 & 1.5 & 1.00 & 5$\pm$1 \\
+H & $(70,24,3)$ & 70 & 284 & 36$\pm$4 & 1.5 & 0.99 & 6$\pm$0 \\
+H & $(70,56,1)$ & 70 & 252 & 44$\pm$10 & 1.5 & 0.97 & 5$\pm$1 \\
+H & $(70,56,3)$ & 70 & 476 & 30$\pm$3 & 1.5 & 0.98 & 8$\pm$2 \\
+H & $(70,96,1)$ & 70 & 332 & 92$\pm$4 & 2.0 & 0.97 & 8$\pm$2 \\
+H & $(70,96,3)$ & 70 & 716 & 57$\pm$12 & 1.6 & 0.91 & 10$\pm$3 \\
+\midrule
+K & $(70,56,1)$ & 70 & 252 & 44$\pm$10 & 1.5 & 0.97 & 5$\pm$1 \\
+K & $(70,56,3)$ & 70 & 476 & 30$\pm$3 & 1.5 & 0.98 & 8$\pm$2 \\
+K & $(70,56,5)$ & 70 & 700 & 51$\pm$4 & 1.5 & 0.94 & 19$\pm$4 \\
+K & $(70,56,7)$ & 70 & 924 & 74$\pm$2 & 1.5 & 0.85 & 39$\pm$7 \\
+\bottomrule
+\end{tabular}
+\end{table}
