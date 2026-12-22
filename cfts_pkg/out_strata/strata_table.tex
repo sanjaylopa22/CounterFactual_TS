@@ -1,0 +1,33 @@
+\begin{table}[t]
+\centering
+\caption{Validity and edit size by difficulty of the window. Difficulty is the distance of the explained model's forecast from the band, relative to the band width and averaged over steps; windows are cut into equal-count strata (1 = closest to the band). ``Returned'' is the share of windows with a returned counterfactual; $\ell_1$ is over returned counterfactuals. Mean over seeds.}
+\label{tab:strata}
+\small
+\begin{tabular}{llcccccc}
+\toprule
+ & & \multicolumn{2}{c}{ForecastCF} & \multicolumn{2}{c}{QP-1} & \multicolumn{2}{c}{QP-3} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Data & Stratum & returned & $\ell_1$ & returned & $\ell_1$ & returned & $\ell_1$ \\
+\midrule
+CIF2016 & 1 & 1.00 & 0.096 & 1.00 & 0.013 & 1.00 & 0.118 \\
+ & 2 & 1.00 & 0.219 & 1.00 & 0.028 & 1.00 & 0.194 \\
+ & 3 & 1.00 & 0.266 & 1.00 & 0.050 & 1.00 & 0.264 \\
+ & 4 & 1.00 & 0.404 & 1.00 & 0.227 & 1.00 & 0.529 \\
+\midrule
+M4\_FINANCE & 1 & 1.00 & 0.106 & 0.99 & 0.016 & 0.99 & 0.030 \\
+ & 2 & 1.00 & 0.207 & 1.00 & 0.023 & 0.99 & 0.055 \\
+ & 3 & 1.00 & 0.277 & 1.00 & 0.115 & 1.00 & 0.167 \\
+ & 4 & 1.00 & 1.009 & 0.97 & 0.747 & 0.96 & 0.811 \\
+\midrule
+NN5 & 1 & 1.00 & 0.055 & 1.00 & 0.021 & 0.99 & 0.041 \\
+ & 2 & 1.00 & 0.087 & 1.00 & 0.041 & 0.99 & 0.059 \\
+ & 3 & 1.00 & 0.120 & 0.99 & 0.054 & 0.99 & 0.071 \\
+ & 4 & 1.00 & 0.198 & 0.96 & 0.080 & 0.94 & 0.098 \\
+\midrule
+TOURISM & 1 & 1.00 & 0.165 & 0.97 & 0.062 & 0.93 & 0.088 \\
+ & 2 & 1.00 & 0.337 & 0.84 & 0.123 & 0.71 & 0.150 \\
+ & 3 & 1.00 & 0.420 & 0.62 & 0.163 & 0.50 & 0.183 \\
+ & 4 & 1.00 & 0.914 & 0.25 & 0.288 & 0.15 & 0.317 \\
+\bottomrule
+\end{tabular}
+\end{table}
